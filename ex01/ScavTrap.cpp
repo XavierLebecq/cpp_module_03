@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 18:41:16 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/19 22:48:56 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/23 16:45:57 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,5 +54,5 @@ ScavTrap::~ScavTrap()
 
 void	ScavTrap::guardGate()
 {
-	std::cout << "ScavTrap " << name << " is now in Gate Keeper mode.";
+	std::cout << "ScavTrap " << name << " is now in Gate Keeper mode." << std::endl;
 }

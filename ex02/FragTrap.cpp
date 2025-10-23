@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 18:41:16 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/19 22:45:04 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/23 17:38:42 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,7 +43,7 @@ FragTrap& FragTrap::operator=(const FragTrap &rhs)
 		hit_points = rhs.hit_points;
 		energy_points = rhs.energy_points;
 		attack_damage = rhs.attack_damage;
-		std::cout << "[Frag] Constructor Assign Called (" << name << ")" << std::endl;
+		std::cout << "[Frag] Assignment operator called (" << name << ")" << std::endl;
 	}
 	return (*this);
 }
@@ -53,7 +53,7 @@ FragTrap::~FragTrap()
 	std::cout << "[Frag] Destructor Called" << std::endl;
 }
 
-void	highFivesGuys(void)
+void	FragTrap::highFivesGuys(void)
 {
 	std::cout << "Can i get an high five?" << std::endl;
 }
