@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 18:41:16 by xlebecq           #+#    #+#             */
-/*   Updated: 2025/10/19 22:47:25 by xlebecq          ###   ########.fr       */
+/*   Updated: 2025/10/23 17:59:16 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,7 +59,7 @@ ClapTrap::~ClapTrap()
 
 void	ClapTrap::attack(const std::string& target)
 {
-	if (energy_points > 0 || hit_points > 0)
+	if (energy_points > 0 && hit_points > 0)
 	{
 		std::cout << "ClapTrap " << name << " attacks " << target << " causing " \
 			<< attack_damage << " points of damage!" << std::endl;
